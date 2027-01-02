@@ -34,72 +34,92 @@
   <h1>Privacy Policy</h1>
   <p class="meta"><strong>Application:</strong> I'm Okay – Daily Check-In<br>
     <strong>Package name:</strong> com.bqsqwad.imokay<br>
+    <strong>Applies to:</strong> version 1.1.0 and later<br>
     <strong>Last updated:</strong> 2 January 2027<br>
     <strong>Privacy contact:</strong> <a href="mailto:bqsqwadtechnologies@bqsqwad.com">bqsqwadtechnologies@bqsqwad.com</a>
   </p>
-  <p>This Privacy Policy explains how BQ Sqwad Technologies (“we”, “us”, “our”) handles information in the I'm Okay – Daily Check-In mobile application (the “App”). I'm Okay lets an older person tap one button each day to confirm they are okay, and lets their phone alert chosen family members or caregivers if the daily check-in is missed.</p>
-  <p><strong>In short:</strong> the App has no account, no sign-in and no server. Everything you enter stays on your phone. We do not collect, receive, sell or share your personal information. There are no ads and no analytics or tracking tools in the App.</p>
+  <p>This Privacy Policy explains how BQ Sqwad Technologies (“we”, “us”, “our”) collects, uses and shares information in the I'm Okay – Daily Check-In mobile application (the “App”). I'm Okay lets an older person check in once or more each day, and lets the family members who joined with that person's private family code see the check-in, exchange messages and get an instant alert if a check-in is missed or SOS is used.</p>
+  <p><strong>In short:</strong> to connect a family, the App needs an account and stores your family's check-ins, messages and alerts in the cloud using Google Firebase. Only you and the family members you let in with your family code can see them. We do not sell your information, there are no ads, and there are no analytics or advertising trackers in the App. You can delete your account and its data from inside the App at any time.</p>
 
-  <h2>1. Information you enter</h2>
-  <p>You may enter the following. It is stored only in the App's private storage on your device:</p>
+  <h2>1. Information we collect</h2>
+  <table>
+    <tr><th>Information</th><th>Why we use it</th></tr>
+    <tr><td><strong>Account details:</strong> your email address and password (passwords are handled by Firebase Authentication and never seen by us), or, if you choose Google sign-in, your Google account name, email address and account ID.</td><td>Creating your account, signing you in and resetting your password.</td></tr>
+    <tr><td><strong>Profile:</strong> your name, your role (senior or family member), your relationship to the senior, an optional phone number and your chosen colour and emoji.</td><td>Showing your family who you are and letting them call you from the App.</td></tr>
+    <tr><td><strong>Family code and family circle:</strong> the senior's 8-character family code and the list of family members who joined with it.</td><td>Linking family members to the right senior and controlling who can see their updates.</td></tr>
+    <tr><td><strong>Check-in data:</strong> check-in times, optional daily mood, check-in schedule, grace period, pause settings, time zone and current status (okay, waiting, missed or paused).</td><td>Showing the family that the senior is okay and knowing when a check-in has been missed.</td></tr>
+    <tr><td><strong>Messages and alerts:</strong> messages you write (up to 1,000 characters), SOS alerts, missed check-in alerts, all-clear messages and notices when someone joins.</td><td>Letting the family talk to each other and respond to alerts.</td></tr>
+    <tr><td><strong>Location (optional):</strong> the phone's precise or approximate location, only at the moment an SOS or alert is sent and only if you turned on “Share location in alerts” and allowed location permission.</td><td>Adding a map link to that alert so your family can find you. It is not tracked in the background.</td></tr>
+    <tr><td><strong>Device notification token:</strong> an ID that Firebase Cloud Messaging gives your phone.</td><td>Delivering check-in, message and alert notifications to the right phones.</td></tr>
+    <tr><td><strong>Family Plus status:</strong> whether your subscription is active.</td><td>Unlocking Family Plus features.</td></tr>
+  </table>
+  <p>Some settings, such as reminders and the display options you pick, are also kept in the App's private storage on your phone.</p>
+
+  <h2>2. Who can see your information</h2>
   <ul>
-    <li>Your first name and role (senior, or family member/caregiver).</li>
-    <li>Names, phone numbers and relationships of the family contacts you choose.</li>
-    <li>Your check-in time, grace period, reminders and settings.</li>
-    <li>Your check-in history, optional daily mood and the alert history on the phone.</li>
-    <li>On a caregiver's phone: the details of loved ones you look after and their Care PIN.</li>
-    <li>A Care PIN that protects settings. It is saved only as a one-way hashed value on the senior's phone.</li>
+    <li><strong>Your family circle:</strong> a senior's name, phone number, status, check-ins, moods, messages and alerts (including any location attached to an alert) can be seen by the senior and by every family member who joined with the senior's family code. Family members' names, relationships and phone numbers can be seen by the senior and the rest of the circle.</li>
+    <li>Nobody can join without the senior's current family code. The senior can remove a family member or make a new code at any time, and a family member can leave at any time.</li>
+    <li>Our database rules stop anyone outside the family circle, including other App users, from reading this information.</li>
   </ul>
-  <p>We never receive this information. Because there is no server, we cannot see, recover or delete it for you: uninstalling the App or clearing its data removes it.</p>
 
-  <h2>2. Text messages (SMS) and the share sheet</h2>
-  <p>If a check-in is missed, or you hold the SOS button, the App can send a text message to your chosen contacts. Depending on the version and your choice:</p>
+  <h2>3. Service providers</h2>
+  <p>We use these services to run the App. They process information on our behalf and only to provide their service:</p>
   <ul>
-    <li><strong>Automatic text:</strong> with your permission (SEND_SMS), the App sends a standard SMS from your phone's own mobile plan straight to your chosen contacts. Normal carrier charges may apply. The App only sends to the contacts you entered; it does not read your messages or your contacts list.</li>
-    <li><strong>Ready-to-send message:</strong> the App shows a notification or opens your messaging app with the text already written so you, or the senior, can send it.</li>
+    <li><strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore and Firebase Cloud Messaging) stores accounts and family data and delivers notifications. See the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
+    <li><strong>Our notification server</strong>, hosted on Supabase, receives your sign-in token, notification token, family and event identifiers, your name and your check-in schedule so it can send notifications straight away and alert your family when a check-in is missed, even if your phone is off or offline.</li>
+    <li><strong>Google Play</strong> processes Family Plus payments under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We never receive your card or billing details.</li>
   </ul>
-  <p>Messages travel through your mobile carrier or the messaging app you pick, under their own privacy policies. They do not pass through us.</p>
-
-  <h2>3. Location (optional)</h2>
-  <p>If you turn on “Share location in alerts” and allow location permission, the App reads the phone's location only when it sends an alert or SOS, and adds a map link to that text so your family can find you. Location is not stored, tracked in the background or sent to us. You can turn this off at any time in the App or in Android settings.</p>
+  <p>All information is sent over encrypted connections (HTTPS/TLS). We do not sell your information or share it for advertising. We may disclose information if the law requires it.</p>
 
   <h2>4. Notifications and alarms</h2>
-  <p>The App uses notifications, exact alarms and the “start on boot” permission only to remind you to check in and to run the daily deadline, even after the phone restarts. These run entirely on the device.</p>
+  <p>The App uses notifications, exact alarms and the “start on boot” permission to remind you to check in, to run your daily deadline on time even after the phone restarts, and to show messages and alerts from your family.</p>
 
-  <h2>5. Family Plus subscription</h2>
-  <p>Family Plus is an optional monthly subscription bought through Google Play. Google processes the payment and handles your payment details under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not receive your card or billing information. The App asks Google Play only whether the subscription is active. You can cancel at any time in Google Play → Payments &amp; subscriptions.</p>
-
-  <h2>6. Android permissions</h2>
+  <h2>5. Android permissions</h2>
   <table>
     <tr><th>Permission</th><th>Why</th></tr>
-    <tr><td>Send SMS (full version only)</td><td>Texting your chosen contacts when a check-in is missed or SOS is used.</td></tr>
-    <tr><td>Notifications</td><td>Check-in reminders and alert messages.</td></tr>
+    <tr><td>Internet</td><td>Signing in, syncing your family's check-ins and messages, and notifications.</td></tr>
+    <tr><td>Notifications</td><td>Check-in reminders, family messages and alerts.</td></tr>
     <tr><td>Alarms &amp; reminders / run at start-up</td><td>Keeping the daily deadline on time, including after a restart.</td></tr>
-    <tr><td>Location (optional)</td><td>Adding a map link to an alert, only if you turn it on.</td></tr>
-    <tr><td>Internet / Google Play Billing</td><td>Checking and buying the Family Plus subscription.</td></tr>
+    <tr><td>Location (optional)</td><td>Adding a map link to an SOS or alert, only if you turn it on.</td></tr>
+    <tr><td>Google Play Billing</td><td>Buying and checking the Family Plus subscription.</td></tr>
     <tr><td>Vibration</td><td>Gentle feedback on the check-in button.</td></tr>
   </table>
+  <p>The App does not read your text messages, call log or phone contacts, and it does not send SMS.</p>
 
-  <h2>7. Backups</h2>
-  <p>If Android backup is switched on for your Google account, Android may include the App's settings in your device backup so they can be restored on a new phone. This backup is controlled by Google and your device settings, not by us.</p>
+  <h2>6. How long we keep information</h2>
+  <p>We keep your account and family data while your account exists. When you delete your account, your profile, family code, family links and (for a senior) the family circle and its data are deleted from our database. Messages and alerts you posted in someone else's family circle may remain visible to that circle until the senior deletes their account. Notification tokens are removed when you sign out or delete your account.</p>
 
-  <h2>8. Children</h2>
-  <p>The App is meant for adults and their families. It is not directed at children under 13 and we do not knowingly collect information from them.</p>
-
-  <h2>9. Safety notice</h2>
-  <p>I'm Okay is a reassurance tool, not a medical device or an emergency service. Alerts depend on the phone being on, charged and able to send messages. In an emergency, call your local emergency number.</p>
-
-  <h2>10. Your choices</h2>
+  <h2>7. Deleting your account and data</h2>
   <ul>
-    <li>Edit or delete contacts and history inside the App at any time.</li>
-    <li>Withdraw any permission in Android settings.</li>
-    <li>Delete all data by uninstalling the App or using Settings → Apps → I'm Okay → Clear storage.</li>
+    <li><strong>In the App:</strong> open Settings and choose Delete account. You may be asked to sign in again first.</li>
+    <li><strong>By email:</strong> if you can no longer use the App, email <a href="mailto:bqsqwadtechnologies@bqsqwad.com">bqsqwadtechnologies@bqsqwad.com</a> from the email address on your account with the subject “Delete my I'm Okay account”. We will delete your account and its data within 30 days.</li>
+  </ul>
+  <p>Uninstalling the App removes the data stored on your phone but does not delete your account.</p>
+
+  <h2>8. Your choices and rights</h2>
+  <ul>
+    <li>Change your name, phone number and settings in the App at any time.</li>
+    <li>Turn off location sharing in the App or withdraw any permission in Android settings.</li>
+    <li>Leave a family circle, remove a family member or make a new family code.</li>
+    <li>Ask us for a copy of your information, or to correct or delete it, by emailing us. Depending on where you live, you may have further rights under local data protection law.</li>
   </ul>
 
-  <h2>11. Changes</h2>
-  <p>We may update this Policy. The “Last updated” date above shows the latest version. Important changes will be noted in the App's store listing.</p>
+  <h2>9. Backups</h2>
+  <p>If Android backup is switched on for your Google account, Android may include the App's on-device settings in your device backup. This backup is controlled by Google and your device settings.</p>
 
-  <h2>12. Contact</h2>
+  <h2>10. Security</h2>
+  <p>We use Firebase Authentication, encrypted connections and database rules that limit each family's data to that family. No system is completely secure, so please keep your password and family code private.</p>
+
+  <h2>11. Children</h2>
+  <p>The App is meant for adults and their families. It is not directed at children and we do not knowingly collect information from anyone under 18. If you believe a child has created an account, contact us and we will delete it.</p>
+
+  <h2>12. Safety notice</h2>
+  <p>I'm Okay is a reassurance tool, not a medical device or an emergency service. Alerts depend on phones being on, charged and connected to the internet. In an emergency, call your local emergency number.</p>
+
+  <h2>13. Changes</h2>
+  <p>We may update this Policy. The “Last updated” date above shows the latest version. Important changes will be shown in the App or its store listing.</p>
+
+  <h2>14. Contact</h2>
   <p>BQ Sqwad Technologies<br>Email: <a href="mailto:bqsqwadtechnologies@bqsqwad.com">bqsqwadtechnologies@bqsqwad.com</a></p>
 
   <footer>© 2027 BQ Sqwad Technologies. All rights reserved. · <a href="index.html">All privacy policies</a></footer>
